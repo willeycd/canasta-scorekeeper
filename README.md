@@ -1,4 +1,4 @@
-# Canasta Scorekeeper 1.1
+# Canasta Scorekeeper 1.2
 
 A static, mobile-first progressive web app for the family's custom Canasta scoring. No backend, dependencies, API keys, accounts or build step.
 
@@ -12,8 +12,9 @@ A static, mobile-first progressive web app for the family's custom Canasta scori
 Official guide: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
 
 ## Use
-- Settings: enter two team names and four players in rotation order. Select Player 1's teammate (default Player 3). Save frequent lineups and rename Score 1 / Score 2 to your preferred terms.
-- Score: enter the two signed scores per team, optionally use the card calculator to replace a selected entry, and record the hand.
+- Teams: enter two team names and four players in rotation order. Select Player 1's teammate (default Player 3) and save frequent lineups. Open Teams directly from the Score screen or bottom navigation. New games open team setup.
+- Settings: customize the score entry labels (Main Points and Bonus Points by default). Existing generic labels are migrated automatically; custom labels and saved games are retained.
+- Score: enter Main Points and Bonus Points (or customized labels) per team, optionally use the card calculator to replace a selected entry, and record the hand.
 - History: edit or delete current-game hands. All totals and the winner recalculate.
 - At 20,000 or more, the higher team wins; an exact tie continues. For a tie at or above 20,000, agree on the meld threshold manually (none was supplied in the original workbook).
 - Games: view completed results and lifetime player wins/losses on this device. The current completed game is visible immediately and becomes an archive record on starting a new game. Correct scores before archiving; saved games can be viewed, shared or deleted. The archive date is the date the game is moved to the archive. Names are matched case-insensitively; choose distinct names. Changing names or loading a lineup changes the current game, so do this before beginning unless correcting a mistake.
